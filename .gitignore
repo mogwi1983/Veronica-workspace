@@ -6,3 +6,6 @@ __pycache__/
 .DS_Store
 tmp/
 scheduler/
+memory/long-term/index.db*
+memory/long-term/index.db-shm
+memory/long-term/index.db-wal
