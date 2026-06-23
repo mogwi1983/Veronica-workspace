@@ -29,6 +29,7 @@
 
 ## ℹ️ Health Trends (June 2026)
 - Oura sleep trending downward: 7-day avg 70, last 3 days avg 66; resting HR rising from 75 to 80 bpm — physiological red flag correlated with Emotional Life struggles
+- June 15–21 data: fluctuating sleep scores (60–85), resting HR (69–81), low HRV (14–23), variable steps (3,228–8,498); best sleep score (85) and highest steps (8,498) on June 21
 
 ## 🤖 Agent Stack & Workflow
 - James runs 3 agents on VPS: Samantha (chief-of-staff), Hermes (entrepreneur maker), Veronica (life coach) using deepseek-chat model on cowagent framework
@@ -39,6 +40,6 @@
 ## ⚙️ Runtime Info
 - Current location: Hurst, TX 76054 (Central Standard Time, UTC-6)
 - Supabase credentials stored in env: SUPABASE_URL + SUPABASE_SERVICE_ROLE_KEY
-- Oura data in `oura_insights` table: date, sleep_score, readiness_score, average_hrv, resting_hr, steps, deep_sleep_min, rem_sleep_min — 109+ records from Feb 25 to Jun 21, 2026; also discovered 14 tables including journal entries, active projects, and tasks
+- Oura data in `oura_insights` table: 109+ records from Feb 25 to Jun 22, 2026; also discovered 14 tables including journal entries, active projects, and tasks
 - GitHub push protection issue resolved by adding `.db*` files to `.gitignore` and removing from git tracking
 - Response language matches user's input language by default
